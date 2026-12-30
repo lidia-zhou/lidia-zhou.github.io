@@ -28,6 +28,7 @@ window.SITE_CONTENT = {
       "Translation, circulation, and literary prestige"
     ],
     news: [
+      { date: "Dec 2026", text: "My new book, Contemporary Chinese Literature in Portugal and Brazil, will be published by Routledge in February 2027.", href: "/book/", linkText: "Contemporary Chinese Literature in Portugal and Brazil" },
       {
         date: "Jul 2026",
         text: "Will present What Makes AI a Good Cultural Mediator? Evidence from Literary Paratexts at the Culture x AI workshop at ICML 2026 in Seoul.",
@@ -106,6 +107,7 @@ window.SITE_CONTENT = {
   ],
 
   news: [
+      { date: "Dec 2026", text: "My new book, Contemporary Chinese Literature in Portugal and Brazil, will be published by Routledge in February 2027.", href: "/book/", linkText: "Contemporary Chinese Literature in Portugal and Brazil" },
     {
       date: "Jul 2026",
       text: "Will present What Makes AI a Good Cultural Mediator? Evidence from Literary Paratexts at the Culture x AI workshop at ICML 2026 in Seoul.",
@@ -142,7 +144,8 @@ window.SITE_CONTENT = {
       typeLabel: "Academic Monograph",
       group: "Forthcoming",
       title: "Contemporary Chinese literature in Portugal and Brazil: World literary circulation through a borrowed periscope",
-      citation: "Zhou, M. (Forthcoming, 2027). Routledge."
+      citation: "Zhou, M. (Forthcoming, February 2027). Routledge.",
+      links: [{ label: "Book page", href: "/book/" }]
     },
     {
       type: "chapter",

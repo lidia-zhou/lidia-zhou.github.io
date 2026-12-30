@@ -236,7 +236,7 @@ let filterButtons = document.querySelectorAll('.filter-button');
 let publications = document.querySelectorAll('.publication-card[data-type]');
 let publicationGroups = document.querySelectorAll('.pub-group-heading');
 
-const links = document.querySelectorAll('.site-nav a, .side-nav a');
+const links = document.querySelectorAll('.site-nav a[href^="#"], .side-nav a[href^="#"]');
 const sections = [...links].map((link) => document.querySelector(link.getAttribute('href'))).filter(Boolean);
 const observer = new IntersectionObserver(
   (entries) => {
