@@ -3658,6 +3658,19 @@
         ]
       }
     </script>
+  <style>
+#feature{display:flex!important;align-items:center;gap:clamp(18px,2vw,34px);padding:22px 4%;margin:24px 0;background:linear-gradient(106deg,#e5eff2,#f5f8fa);border-block:1px solid #d7e4ea;text-align:left}
+#feature img{width:clamp(100px,9vw,131px);display:block;height:auto;box-shadow:0 9px 16px #18333f30}
+#feature a{text-decoration:none}
+#feature small{font:700 11px/1.4 system-ui;letter-spacing:1.35px;color:#8b2e40;display:block}
+#feature b{display:block;color:#171717;font:normal clamp(24px,2.15vw,34px)/1.07 Georgia;margin:10px 0 6px;text-wrap:balance}
+#feature i{font:italic 17px/1.25 Georgia;color:#355869;display:block}
+#feature div div{display:flex;gap:20px;align-items:center;margin-top:16px;flex-wrap:wrap}
+#feature div div a{font:650 13px system-ui;color:#284f60}
+#feature div div a:first-child{background:#181818;color:white!important;padding:9px 15px}
+#feature a:hover{text-decoration:underline}
+@media(max-width:650px){#feature{padding:17px 12px;gap:13px}#feature img{width:81px}#feature b{font-size:20px}#feature small{font-size:9px;letter-spacing:.6px}#feature i{font-size:14px}#feature div div{gap:10px;margin-top:11px}#feature div div a{font-size:11px}#feature div div a:first-child{padding:7px}}
+</style><style>html body.view-about #about.hero-section.is-active-view #feature div div a:first-child{color:#fff!important}</style>
   </head>
   <body>
     <header class="site-header">
@@ -3670,7 +3683,7 @@
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#news">News</a>
-        <a href="/book/">Book</a>
+        <a href="/book/">Book<sup style="color:#913347;font:700 9px system-ui;letter-spacing:1px;margin-left:4px">NEW</sup></a>
         <a href="#projects">Projects</a>
         <a href="#publications">Publications</a>
         <a href="#teaching">Teaching</a>
@@ -3695,6 +3708,7 @@
               corpus-based interpretation to study AI as a cultural technology: one that frames literary
               canons, translates cultural nuance, and reconfigures multilingual exchange.
             </p>
+            <div id="feature"><a href="/book/"><img src="assets/routledge-9781041065647.png" alt="Routledge book cover"></a><div><small>FORTHCOMING BOOK &nbsp; · &nbsp; FEBRUARY 2027</small><a href="/book/"><b>Contemporary Chinese Literature in Portugal and Brazil</b><i>World Literary Circulation through a Borrowed Periscope</i></a><div><a href="/book/">Explore the book →</a><a href="https://www.routledge.com/Contemporary-Chinese-Literature-in-Portugal-and-Brazil-World-Literary-Circulation-through-a-Borrowed-Periscope/Zhou/p/book/9781041065647">Routledge ↗</a></div></div></div>
             <p class="inline-interest-label">Research Interests</p>
             <div class="keyword-strip" aria-label="Research keywords">
               <span>AI and Culture</span>
@@ -4178,5 +4192,6 @@
     </style>
     <script src="content.js?v=20261230-book"></script>
     <script src="script.js?v=20261230-book"></script>
+  <script>const narrowHome=matchMedia('(max-width:650px)');function placeFeature(){document.querySelector(narrowHome.matches?'#about h2':'#about .lead').after(document.getElementById('feature'))}placeFeature();narrowHome.addEventListener('change',placeFeature)</script>
   </body>
 </html>
