@@ -12,23 +12,25 @@ window.SITE_CONTENT = {
     kicker: "Assistant Professor / AI Humanities Researcher",
     title: "AI, culture, and the digital life of literature.",
     paragraphs: [
-      "I am a tenure-track Assistant Professor in the Department of Translation at The Chinese University of Hong Kong. My research brings together digital humanities, translation studies, and cultural analytics to examine how literature and culture circulate across languages, institutions, and technologies. I am particularly interested in how cultural visibility is produced, how literary value is negotiated, and how technologies shape what we encounter, read, and remember.",
-      "My work on world literary circulation examines the role of translation, publishing, and cultural intermediaries in shaping the international recognition of literary works. In my forthcoming monograph with Routledge, I develop the concept of the borrowed periscope to theorise how literary visibility is mediated across unevenly connected literary fields.",
-      "My current research extends these questions to artificial intelligence. I investigate how large language models and algorithmic systems participate in canon formation, cultural representation, and multilingual knowledge production. Combining computational approaches with historically and culturally informed interpretation, I study AI as a research method, an object of critical inquiry, and a resource for humanities education."
+      "I am a tenure-track Assistant Professor in the Department of Translation at The Chinese University of Hong Kong. My research examines AI in culture and culture in AI. I investigate how artificial intelligence reshapes creativity, cultural representation, and literary value, and how languages, cultural traditions, and systems of knowledge are encoded, negotiated, and reproduced within AI systems.",
+      "I approach AI as a research method, an object of critical inquiry, and a site of pedagogical experimentation. Drawing on digital humanities, cultural analytics, and translation studies, I combine computational methods with humanistic interpretation to study algorithmic canon formation, cultural mediation, multilingual knowledge production, and the cultural consequences of generative AI.",
+      "My work on AI builds on a longstanding interest in how literature and culture circulate across languages, institutions, and technologies. In my forthcoming monograph with Routledge, I develop the concept of the borrowed periscope to theorise how literary visibility is produced across unevenly connected literary fields. This framework also informs my current research on how algorithms and large language models mediate cultural recognition and shape the conditions under which literary works become visible, legible, and discoverable."
     ],
     keywords: [
       "AI and Culture",
+      "Generative AI",
       "Digital Humanities",
       "Cultural Analytics",
-      "World Literature",
-      "Translation Studies"
+      "Translation Studies",
+      "World Literature"
     ],
     interests: [
       "AI and Culture",
+      "Generative AI",
       "Digital Humanities",
       "Cultural Analytics",
-      "World Literature",
-      "Translation Studies"
+      "Translation Studies",
+      "World Literature"
     ],
     news: [
       { date: "Dec 2026", text: "My new book, Contemporary Chinese Literature in Portugal and Brazil, will be published by Routledge in February 2027.", href: "/book/", linkText: "Contemporary Chinese Literature in Portugal and Brazil" },
