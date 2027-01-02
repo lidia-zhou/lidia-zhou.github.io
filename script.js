@@ -38,7 +38,7 @@ const renderContent = () => {
       .forEach((paragraph, index) => {
         const lead = document.createElement('p');
         lead.className = index === content.home.paragraphs.length - 1 ? 'lead' : 'lead compact';
-        lead.textContent = paragraph;
+        lead.innerHTML = escapeHtml(paragraph).replace('borrowed periscope', '<em>borrowed periscope</em>');
         title.insertAdjacentElement('afterend', lead);
       });
   }
